@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.tvpro",
-  "versionCode": 17,
-  "versionName": "1.0.17",
+  "versionCode": 18,
+  "versionName": "1.0.18",
   "minSdk": 23,
-  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.17.apk",
-  "size": 4489955,
-  "sha256": "2571f18bc57affe0a695324b645edaa9828e4a0d583a7f19fbee273c0f91e22c",
-  "notes": "Cinco radios nuevas de Chile y Argentina en favoritos."
+  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.18.apk",
+  "size": 4490293,
+  "sha256": "bc863a77cc98d5c4d485bcdacec17140907364540409400bcaa8a3a0dd2c863e",
+  "notes": "Más canales de cine en favoritos."
 }
