@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.tvpro",
-  "versionCode": 20,
-  "versionName": "1.0.20",
+  "versionCode": 21,
+  "versionName": "1.0.21",
   "minSdk": 23,
-  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.20.apk",
-  "size": 4533906,
-  "sha256": "4032762b99b0243737d86193f94510a0f691823da60c3cdc4f2860b04a42239a",
-  "notes": "Programación de canales, temporizador, y en el celular volumen, brillo y bloqueo."
+  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.21.apk",
+  "size": 4541348,
+  "sha256": "970355fcb9b75687c0c3a575437f96375e1cdb2f853348e51c6b52537a49f5b4",
+  "notes": "Buscador en el inicio, barra con el programa y los últimos canales, ventana pequeña en el celular y aviso de actualización mejorado."
 }
