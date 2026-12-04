@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43716,
-  "versionName": "22.13",
+  "versionCode": 43717,
+  "versionName": "22.14",
   "minSdk": 22,
-  "url": "https://dicapo09.github.io/releases/DicapoTV_22.13.apk",
+  "url": "https://dicapo09.github.io/releases/DicapoTV_22.14.apk",
   "size": 48868983,
-  "sha256": "e3a60ee4eb5ac5f74ec62e9541f5e7cca44d529be94ee5eea87ea5836151e8f7",
-  "notes": "Colores más vivos y más contraste en el video. TVN 3 sigue en 480p."
+  "sha256": "e7a36005d2d523dad2506666ee26e7311465daa1eb2892475c5b261916e34619",
+  "notes": "Carga la lista guardada al instante (5 min), reintentos más espaciados cuando el servidor está ocupado."
 }
