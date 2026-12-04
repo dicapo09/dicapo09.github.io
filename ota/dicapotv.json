@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43717,
-  "versionName": "22.14",
+  "versionCode": 43718,
+  "versionName": "22.15",
   "minSdk": 22,
-  "url": "https://dicapo09.github.io/releases/DicapoTV_22.14.apk",
+  "url": "https://dicapo09.github.io/releases/DicapoTV_22.15.apk",
   "size": 48868983,
-  "sha256": "e7a36005d2d523dad2506666ee26e7311465daa1eb2892475c5b261916e34619",
-  "notes": "Carga la lista guardada al instante (5 min), reintentos más espaciados cuando el servidor está ocupado."
+  "sha256": "1f78555b1998a4fe619f4492431e5a072a79d4524edb4035398e0561450db3f8",
+  "notes": "Pista en el aviso de servidor ocupado: canales en Lista de canales."
 }
