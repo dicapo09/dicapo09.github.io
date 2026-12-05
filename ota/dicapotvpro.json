@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.tvpro",
-  "versionCode": 27,
-  "versionName": "1.0.27",
+  "versionCode": 28,
+  "versionName": "1.0.28",
   "minSdk": 23,
-  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.27.apk",
-  "size": 4549412,
-  "sha256": "3907c203a5e5384d12dea5e68bbe7fb89290c920f9417ce33b216c163f6fb0a0",
-  "notes": "Sonido: refuerzo de graves y sonido envolvente, además del ecualizador de 5 bandas y el volumen extra (en Imagen y sonido)."
+  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.28.apk",
+  "size": 4549885,
+  "sha256": "ea5bae4c6059f3cb4eb1a299ad8db9acfcc82df146bd2c73b14c3beb3c575152",
+  "notes": "El menú Imagen y sonido ahora muestra todas las barras del ecualizador juntas en el celular."
 }
