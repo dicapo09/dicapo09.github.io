@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.tvpro",
-  "versionCode": 22,
-  "versionName": "1.0.22",
+  "versionCode": 24,
+  "versionName": "1.0.24",
   "minSdk": 23,
-  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.22.apk",
-  "size": 4542164,
-  "sha256": "46656a645cbc8896d971414914509293d037a0b4cebd0b9e4bae47af2c77bf5c",
-  "notes": "En el televisor, al mover el control arriba o abajo por la lista de canales en vivo, el canal cambia solo, sin apretar OK."
+  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.24.apk",
+  "size": 4545095,
+  "sha256": "f417e2e04d91620206cc8b07bbacae7d5c310d4879047186fa1e0080ca42b752",
+  "notes": "Nuevo diseño como Dicapo TV: fondo rojo, menú de arriba (TV, Partidos, Destacados, Película, Series, Kids, Anime, Explorar), reloj, marco en la vista previa y barra azul en pantalla completa."
 }
