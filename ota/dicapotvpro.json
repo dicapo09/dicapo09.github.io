@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.tvpro",
-  "versionCode": 26,
-  "versionName": "1.0.26",
+  "versionCode": 27,
+  "versionName": "1.0.27",
   "minSdk": 23,
-  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.26.apk",
-  "size": 4548294,
-  "sha256": "adfa43aec9c78e605663f59b6a2cacf0ee4361efc00c9d63e0600fae2dc03e58",
-  "notes": "Menú de arriba también sobre la lista de canales, deslizar desde la izquierda para abrir el panel de canales y la app entra a TV apenas hay canales."
+  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.27.apk",
+  "size": 4549412,
+  "sha256": "3907c203a5e5384d12dea5e68bbe7fb89290c920f9417ce33b216c163f6fb0a0",
+  "notes": "Sonido: refuerzo de graves y sonido envolvente, además del ecualizador de 5 bandas y el volumen extra (en Imagen y sonido)."
 }
