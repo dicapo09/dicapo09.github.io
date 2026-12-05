@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.tvpro",
-  "versionCode": 21,
-  "versionName": "1.0.21",
+  "versionCode": 22,
+  "versionName": "1.0.22",
   "minSdk": 23,
-  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.21.apk",
-  "size": 4541348,
-  "sha256": "970355fcb9b75687c0c3a575437f96375e1cdb2f853348e51c6b52537a49f5b4",
-  "notes": "Buscador en el inicio, barra con el programa y los últimos canales, ventana pequeña en el celular y aviso de actualización mejorado."
+  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.22.apk",
+  "size": 4542164,
+  "sha256": "46656a645cbc8896d971414914509293d037a0b4cebd0b9e4bae47af2c77bf5c",
+  "notes": "En el televisor, al mover el control arriba o abajo por la lista de canales en vivo, el canal cambia solo, sin apretar OK."
 }
