@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.tvpro",
-  "versionCode": 24,
-  "versionName": "1.0.24",
+  "versionCode": 25,
+  "versionName": "1.0.25",
   "minSdk": 23,
-  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.24.apk",
-  "size": 4545095,
-  "sha256": "f417e2e04d91620206cc8b07bbacae7d5c310d4879047186fa1e0080ca42b752",
-  "notes": "Nuevo diseño como Dicapo TV: fondo rojo, menú de arriba (TV, Partidos, Destacados, Película, Series, Kids, Anime, Explorar), reloj, marco en la vista previa y barra azul en pantalla completa."
+  "url": "https://dicapo09.github.io/releases/DicapoTVPro_1.0.25.apk",
+  "size": 4546557,
+  "sha256": "4d36a1c0f02a3d85bbb00889716bf3dc0519d39691b57b376a11994e78338621",
+  "notes": "La aplicación abre directo en TV con la lista y la vista previa. En pantalla completa, flecha izquierda abre el panel azul de categorías y canales. Diseño rojo como Dicapo TV."
 }
