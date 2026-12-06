@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.tvpro",
-  "versionCode": 36,
-  "versionName": "1.0.36",
+  "versionCode": 37,
+  "versionName": "1.0.37",
   "minSdk": 23,
-  "url": "https://dicapo09.github.io/releases/DicapoTVPro_36.apk",
-  "size": 10606377,
-  "sha256": "fa62fbe0ca9dd14c01fa930893eb72339b058b6c3f278f0dbd248c75803eeee2",
-  "notes": "Celular: al tocar una categoría en el panel azul (Chile, Retro, etc.) ahora se muestran sus canales."
+  "url": "https://dicapo09.github.io/releases/DicapoTVPro_37.apk",
+  "size": 10606370,
+  "sha256": "8e6a9ab5effb600b080480d294d9fe96bfe68e7a7c962444a7d5053336e167c7",
+  "notes": "Programación como en otras apps: horario de inicio ~ fin y título, el programa actual resaltado, y los botones abajo."
 }
