@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.tvpro",
-  "versionCode": 33,
-  "versionName": "1.0.33",
+  "versionCode": 34,
+  "versionName": "1.0.34",
   "minSdk": 23,
-  "url": "https://dicapo09.github.io/releases/DicapoTVPro_33.apk",
-  "size": 10606299,
-  "sha256": "e8e1fd091755b4e4c3e5640ad261da8f673037914f82f74df39d39568e1561ab",
-  "notes": "Nuevo Modo fútbol en Imagen y sonido: un toque deja colores, sonido Deportes, graves y envolvente listos para el partido."
+  "url": "https://dicapo09.github.io/releases/DicapoTVPro_34.apk",
+  "size": 10606371,
+  "sha256": "6a70332189e0259904d7da248660addeda82be8d64f29cb9d5cceb82ca356873",
+  "notes": "Arreglo: el botón Audio ya no se ve cortado en la pantalla del canal."
 }
