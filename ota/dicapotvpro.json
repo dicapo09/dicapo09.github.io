@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.tvpro",
-  "versionCode": 34,
-  "versionName": "1.0.34",
+  "versionCode": 35,
+  "versionName": "1.0.35",
   "minSdk": 23,
-  "url": "https://dicapo09.github.io/releases/DicapoTVPro_34.apk",
-  "size": 10606371,
-  "sha256": "6a70332189e0259904d7da248660addeda82be8d64f29cb9d5cceb82ca356873",
-  "notes": "Arreglo: el botón Audio ya no se ve cortado en la pantalla del canal."
+  "url": "https://dicapo09.github.io/releases/DicapoTVPro_35.apk",
+  "size": 10606383,
+  "sha256": "80e490f576b3c3e4b3b76e84e8f00960f7daf9065f1099b8fe16e3546a3e7de7",
+  "notes": "Arreglo: al elegir un canal de otra categoría (Chile, Retro, etc.) desde el panel azul, ya no vuelve a favoritos."
 }
