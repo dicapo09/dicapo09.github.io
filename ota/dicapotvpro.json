@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.tvpro",
-  "versionCode": 38,
-  "versionName": "1.0.38",
+  "versionCode": 39,
+  "versionName": "1.0.39",
   "minSdk": 23,
-  "url": "https://dicapo09.github.io/releases/DicapoTVPro_38.apk",
-  "size": 10606748,
-  "sha256": "dbdcac050bc5afc9cd41e82480a84ec0dd9c9c38d8d531581ffde908f21dcb04",
-  "notes": "Favoritos: se suman 10 canales (HBO Signature, Plus, Mundi, Family, HBO, PPV 1, El príncipe del rap, Scooby, 13 Teleseries, Mega 2) para que estén en todos tus equipos."
+  "url": "https://dicapo09.github.io/releases/DicapoTVPro_39.apk",
+  "size": 10606771,
+  "sha256": "0f412f70b9d89e2dd45fcd06f2e52fc3537cf4731e123261f993e6b816167c83",
+  "notes": "Favoritos ordenados: televisión, cine y series juntos, los 24/7 juntos y las radios al final."
 }
