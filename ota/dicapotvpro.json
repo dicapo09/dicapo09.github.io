@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.tvpro",
-  "versionCode": 37,
-  "versionName": "1.0.37",
+  "versionCode": 38,
+  "versionName": "1.0.38",
   "minSdk": 23,
-  "url": "https://dicapo09.github.io/releases/DicapoTVPro_37.apk",
-  "size": 10606370,
-  "sha256": "8e6a9ab5effb600b080480d294d9fe96bfe68e7a7c962444a7d5053336e167c7",
-  "notes": "Programación como en otras apps: horario de inicio ~ fin y título, el programa actual resaltado, y los botones abajo."
+  "url": "https://dicapo09.github.io/releases/DicapoTVPro_38.apk",
+  "size": 10606748,
+  "sha256": "dbdcac050bc5afc9cd41e82480a84ec0dd9c9c38d8d531581ffde908f21dcb04",
+  "notes": "Favoritos: se suman 10 canales (HBO Signature, Plus, Mundi, Family, HBO, PPV 1, El príncipe del rap, Scooby, 13 Teleseries, Mega 2) para que estén en todos tus equipos."
 }
