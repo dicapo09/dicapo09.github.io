@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.clima",
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "minSdk": 24,
-  "url": "https://dicapo09.github.io/releases/DicapoClima_1.8.apk",
-  "size": 846387,
-  "sha256": "7681c999d57c0baf4178e9b20acda15ec9dac06d69f8ccd1c082458d79157bf3",
-  "notes": "Luna realista con su fase como se ve desde Chile, y arreglos de pantalla."
+  "url": "https://dicapo09.github.io/releases/DicapoClima_1.9.apk",
+  "size": 786727,
+  "sha256": "e48ec00cee080009cf4dba2f5413cc9d1f80be8a84a77414237e8244b034b248",
+  "notes": "Luna con mares y cráteres más naturales y nubes cúmulo con sombreado real."
 }
