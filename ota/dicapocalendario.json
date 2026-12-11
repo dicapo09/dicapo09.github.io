@@ -1,0 +1,10 @@
+{
+  "packageName": "cl.dicapo.calendario",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "minSdk": 24,
+  "url": "https://dicapo09.github.io/releases/DicapoCalendario_1.0.apk",
+  "size": 294105,
+  "sha256": "68ae3275c25912a463de952035d7ad61af25c18cba177324c178667d27d50ad3",
+  "notes": "Primera versión: calendario de turnos y eventos de Google Calendar."
+}
