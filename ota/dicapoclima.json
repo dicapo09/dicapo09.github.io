@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.clima",
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.10",
   "minSdk": 24,
-  "url": "https://dicapo09.github.io/releases/DicapoClima_1.9.apk",
-  "size": 786727,
-  "sha256": "e48ec00cee080009cf4dba2f5413cc9d1f80be8a84a77414237e8244b034b248",
-  "notes": "Luna con mares y cráteres más naturales y nubes cúmulo con sombreado real."
+  "url": "https://dicapo09.github.io/releases/DicapoClima_1.10.apk",
+  "size": 789851,
+  "sha256": "ee96dce8df31aec834de6fcc79ac910d90c6bb123f0962244fad79edf96a7174",
+  "notes": "Widget 2x2 de tiempo con icono 3D y próximo evento de tu calendario."
 }
