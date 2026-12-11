@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.clima",
-  "versionCode": 11,
-  "versionName": "1.10",
+  "versionCode": 13,
+  "versionName": "1.12",
   "minSdk": 24,
-  "url": "https://dicapo09.github.io/releases/DicapoClima_1.10.apk",
-  "size": 789851,
-  "sha256": "ee96dce8df31aec834de6fcc79ac910d90c6bb123f0962244fad79edf96a7174",
-  "notes": "Widget 2x2 de tiempo con icono 3D y próximo evento de tu calendario."
+  "url": "https://dicapo09.github.io/releases/DicapoClima_1.12.apk",
+  "size": 917179,
+  "sha256": "e7394ba02c7903950bf7d3453c703ca92fbfdf5af158a45c52aed1e125bded55",
+  "notes": "Luna real en las noches despejadas del widget y próximo evento de Google Calendar en el reloj 4x2."
 }
