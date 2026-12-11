@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.clima",
-  "versionCode": 13,
-  "versionName": "1.12",
+  "versionCode": 15,
+  "versionName": "1.14",
   "minSdk": 24,
-  "url": "https://dicapo09.github.io/releases/DicapoClima_1.12.apk",
-  "size": 917179,
-  "sha256": "e7394ba02c7903950bf7d3453c703ca92fbfdf5af158a45c52aed1e125bded55",
-  "notes": "Luna real en las noches despejadas del widget y próximo evento de Google Calendar en el reloj 4x2."
+  "url": "https://dicapo09.github.io/releases/DicapoClima_1.14.apk",
+  "size": 1238438,
+  "sha256": "f9ff1a6a4fffbed06d5c54515374c92f8bb7ab386903f7bc9541b60b26073f7f",
+  "notes": "Próximo evento desde Google Calendar (conexión directa, solo lectura)."
 }
