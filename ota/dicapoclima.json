@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.clima",
-  "versionCode": 16,
-  "versionName": "1.15",
+  "versionCode": 17,
+  "versionName": "1.16",
   "minSdk": 24,
-  "url": "https://dicapo09.github.io/releases/DicapoClima_1.15.apk",
-  "size": 1238350,
-  "sha256": "f774943be20ecbb8734d8e88a4ee24216d2c2b43272c3fd089a61e5daeac0c8b",
-  "notes": "Vuelve a pedir la conexión con Google Calendar al abrir la app si no está conectada."
+  "url": "https://dicapo09.github.io/releases/DicapoClima_1.16.apk",
+  "size": 1251602,
+  "sha256": "1279a40d4b7e7a54ea6af5e3d0764ff655b0c303752a05902aaf9005b6b98c1f",
+  "notes": "Evento en 2 líneas, 'Sensación' en el widget y luna con sombras más claras."
 }
