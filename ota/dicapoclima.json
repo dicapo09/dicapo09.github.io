@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.clima",
-  "versionCode": 15,
-  "versionName": "1.14",
+  "versionCode": 16,
+  "versionName": "1.15",
   "minSdk": 24,
-  "url": "https://dicapo09.github.io/releases/DicapoClima_1.14.apk",
-  "size": 1238438,
-  "sha256": "f9ff1a6a4fffbed06d5c54515374c92f8bb7ab386903f7bc9541b60b26073f7f",
-  "notes": "Próximo evento desde Google Calendar (conexión directa, solo lectura)."
+  "url": "https://dicapo09.github.io/releases/DicapoClima_1.15.apk",
+  "size": 1238350,
+  "sha256": "f774943be20ecbb8734d8e88a4ee24216d2c2b43272c3fd089a61e5daeac0c8b",
+  "notes": "Vuelve a pedir la conexión con Google Calendar al abrir la app si no está conectada."
 }
