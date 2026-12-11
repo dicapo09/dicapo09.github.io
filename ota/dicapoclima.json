@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.clima",
-  "versionCode": 17,
-  "versionName": "1.16",
+  "versionCode": 18,
+  "versionName": "1.17",
   "minSdk": 24,
-  "url": "https://dicapo09.github.io/releases/DicapoClima_1.16.apk",
+  "url": "https://dicapo09.github.io/releases/DicapoClima_1.17.apk",
   "size": 1251602,
-  "sha256": "1279a40d4b7e7a54ea6af5e3d0764ff655b0c303752a05902aaf9005b6b98c1f",
-  "notes": "Evento en 2 líneas, 'Sensación' en el widget y luna con sombras más claras."
+  "sha256": "cf3d1480f1f90a1c3dd2db420b5d243747550f8965d2a53d7039f5e720eedde3",
+  "notes": "Widget reloj más compacto: el evento en 2 líneas y 'Sensación' caben sin cortarse."
 }
