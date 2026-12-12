@@ -1,10 +1,10 @@
 {
   "packageName": "cl.dicapo.clima",
-  "versionCode": 18,
-  "versionName": "1.17",
+  "versionCode": 19,
+  "versionName": "1.18",
   "minSdk": 24,
-  "url": "https://dicapo09.github.io/releases/DicapoClima_1.17.apk",
-  "size": 1251602,
-  "sha256": "cf3d1480f1f90a1c3dd2db420b5d243747550f8965d2a53d7039f5e720eedde3",
-  "notes": "Widget reloj más compacto: el evento en 2 líneas y 'Sensación' caben sin cortarse."
+  "url": "https://dicapo09.github.io/releases/DicapoClima_1.18.apk",
+  "size": 1313350,
+  "sha256": "35b31a3957363deaaeed6d6e8afe09687aacb6e24e92e06e87b4090335ed44fd",
+  "notes": "Sol y nubes 3D más realistas, y luna real también con nubes de noche."
 }
